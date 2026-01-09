@@ -7,13 +7,13 @@
 
 - 🔭 I’m currently working on **Improving my Programming skills**
 
-- 🌱 I’m currently learning **Frameworks**
+- 🌱 I’m currently learning **Frameworks and Back-end Programming**
 
 - 👯 I’m looking to collaborate on **Development Teams**
 
 - 🤝 I’m looking for help with **Website Development**
 
-- 💬 Ask me about **3D Modeling, Game Development, Software Development, and Website Development**
+- 💬 Ask me about **3D Modeling, Game Development, and Software Development**
 
 - 📫 How to reach me **Johnvincentpenafiel4@gmail.com**
 
